@@ -15,6 +15,5 @@ description = "A fluent assertion library for MoonBit"
 source = "src/"
 
 import {
-  "moonbitlang/async@0.22.4",
   "moonbitlang/x@0.5.5",
 }

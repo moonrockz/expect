@@ -1,11 +1,15 @@
 import {
-  "moonbitlang/async",
+  "moonbitlang/core/async",
 }
 
 supported_targets = "native+js+wasm"
 
 import {
-  "moonbitlang/async",
+  "moonbitlang/core/async",
   "moonrockz/expect",
   "moonrockz/expect/async_expect",
 } for "test"
+
+options(
+  "allow-experimental-packages": [ "moonbitlang/core/async" ],
+)

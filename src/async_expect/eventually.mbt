@@ -1,6 +1,7 @@
-// Assertions for async code. This package depends on `moonbitlang/async`,
-// so it is separate from `moonrockz/expect`: import it only when you need
-// it. `moonbitlang/async` supports the native, js and wasm targets.
+// Assertions for async code. This package depends on
+// `moonbitlang/core/async`, so it is separate from `moonrockz/expect`:
+// import it only when you need it. It supports the native, js and wasm
+// targets.
 
 ///|
 /// Run `block` until it passes, or until `timeout` milliseconds have passed.

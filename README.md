@@ -325,8 +325,10 @@ and `@quickcheck.Shrink`.
 
 `moonrockz/expect/async_expect` has `eventually`, which retries a block of
 assertions until it passes or a timeout runs out. It depends on
-`moonbitlang/async`, so it is a separate package: import it only when you
-need it. It supports the native, js and wasm targets.
+`moonbitlang/core/async`, so it is a separate package: import it only when
+you need it. It supports the native, js and wasm targets. It does not depend
+on the standalone `moonbitlang/async` package, so your module does not need
+it either.
 
 ```moonbit
 import {
